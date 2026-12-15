@@ -22,7 +22,7 @@ redirect_from:
 
 Hi, everyone! I am currently a third-year PhD student (10.2024–) in the [NLP Group at King's College London](https://kclnlp.github.io/). I am fortunate to be supervised by [Dr. Lin Gui](https://sites.google.com/view/lin-gui/about-me) and [Prof. Yulan He](https://sites.google.com/view/yulanhe). I completed my MSc in Artificial Intelligence at the University of Edinburgh and my BEng in Electronics and Electrical Engineering through the joint programme between the University of Edinburgh and North China Electric Power University (NCEPU). I was fortunate to be supervised by [Prof. Frank Keller](https://homepages.inf.ed.ac.uk/keller/) for my MSc and [Dr. Jiabin Jia](https://eng.ed.ac.uk/about/people/dr-jiabin-jia) for my BEng.
 
-My current research focuses on **Interactive and omni-modal models** and **Harness-level recursive self-improvement (RSI)**, with a particular interest in **Personal agents**. I am currently a **Senior Researcher Intern at Today AI**, responsible for **mid-training and post-training of interactive models**. I have led or co-led **8 research works as first/co-first author**, with publications at **NeurIPS, AAAI (Oral), ACL, and LREC-COLING**, among others. Previously, I was a **Qingyun Research Intern at Tencent Yuanbao**.
+My current research focuses on **interactive and omni-modal models** and **harness-level recursive self-improvement (RSI)**, with a particular interest in **personal agents**. I am currently a **Senior Researcher Intern at Today AI**, responsible for **mid-training and post-training of interactive models**. I have led or co-led **8 research works as first/co-first author**, with publications at **NeurIPS, AAAI (Oral), ACL, and LREC-COLING**, among others. Previously, I was a **Qingyun Research Intern at Tencent Yuanbao**.
 
 ⭐ I am actively seeking job opportunities. Please feel free to contact me about relevant openings.
 
@@ -45,21 +45,16 @@ My current research focuses on **Interactive and omni-modal models** and **Harne
 </div>
 
 <span class="anchor" id="research-summary"></span>
-<span class="anchor" id="-research-summary"></span>
-
 <h1 id="research-interests">🔍 Research Interests</h1>
 
-My work connects **model training** with the **memory, evaluation, and harnesses** that support effective interaction and improvement through feedback. My current research interests include:
+- **Interactive and Omni-Modal Models.** I work on mid-training and post-training of interactive models for personal agents. I aim to enable natural, sustained interaction across modalities, with agents that understand evolving user needs.
 
-* **Interactive and Omni-Modal Models.** I work on mid-training and post-training for interactive models, with a current focus on personal agents and omni-modal interaction. I am interested in how model capabilities and agent harnesses can work together to support effective, sustained interaction.
+- **Harness Self-Improvement and RSI.** I explore harness-level recursive self-improvement for interactive and omni-modal agents. My goal is to develop feedback loops that let agents improve their memory, workflows, and supporting harnesses over time.
 
-* **Harness Self-Improvement and RSI.** I investigate how agents can improve their memory, behaviour, and supporting harnesses through interaction and feedback. My current work explores **harness-level recursive self-improvement** for interactive and omni-modal agents.
+- **Agent Memory and Context Management.** My work spans efficient QA representations and retrieval ([EEE-QA, LREC-COLING 2024](https://aclanthology.org/2024.lrec-main.490/); [EmbQA, ACL 2025](https://arxiv.org/abs/2503.01606); [SPS, AAAI 2026 Oral](https://arxiv.org/abs/2508.05909)) and structured long-term agent memory ([xMemory, NeurIPS 2026](https://arxiv.org/abs/2602.02007)). I am interested in **adaptive memory organisation and utility-driven memory evolution**.
 
-* **Agent Memory and Context Management.** I study how agents organise, retrieve, and use experience over time. My work spans efficient QA representations through [EEE-QA (LREC-COLING 2024)](https://aclanthology.org/2024.lrec-main.490/), retrieval and context selection through [EmbQA (ACL 2025)](https://arxiv.org/abs/2503.01606) and [SPS (AAAI 2026 Oral)](https://arxiv.org/abs/2508.05909), and structured long-term memory through [xMemory (NeurIPS 2026)](https://arxiv.org/abs/2602.02007). My current interests include **adaptive memory organisation and utility-driven memory evolution**.
+- **Agent Evaluation and Collaboration.** My work includes [GroupAssistBench](https://arxiv.org/abs/2611.04867) for memory-informed group assistance and **CoMateEval** for dynamic multi-party collaboration (both submitted to ICLR 2027). I focus on **effective assistance and coordination in realistic interactions**.
 
-* **Agent Evaluation and Collaboration.** I develop benchmarks for evaluating how agents use memory and fulfil responsibilities in realistic interactions. My recent work includes [GroupAssistBench](https://arxiv.org/abs/2611.04867) for memory-informed group assistance and **CoMateEval** for dynamic multi-party collaboration.
-
-My broader research experience includes **efficient LLM reasoning** ([CODI, EMNLP 2025](https://arxiv.org/abs/2502.21074)), **robustness and hallucination detection** ([OSCR-Attack, ACL Findings 2026](https://aclanthology.org/2026.findings-acl.1235/); [ICML 2026](https://proceedings.mlr.press/v306/qi26d.html)), and **multimodal reasoning and generation** ([VQG, ACL ALVR 2024](https://aclanthology.org/2024.alvr-1.12/); [Human Motion Generation, TPAMI 2025](https://www.techrxiv.org/doi/full/10.36227/techrxiv.172793202.22697340)).
 
 <!-- Keep these HTML lines flush left, without blank lines inside the container. -->
 <span class="anchor" id="internships"></span>
@@ -108,22 +103,22 @@ My broader research experience includes **efficient LLM reasoning** ([CODI, EMNL
 <h1 id="news">🔥 News</h1>
 <div class="news-list" tabindex="0" aria-label="Recent news">
 <ul>
-<li title="SoS-RoPE: Structure-Aware and Serialization-Invariant Positional Encoding for Retrieval-Augmented Generation"><b>2026.11</b>: Our work on <b>positional encoding for retrieval-augmented generation</b> was accepted at <b>AAAI</b>.</li>
-<li><b>2026.11</b>: I joined <b>Today AI</b> as a <b>Senior Researcher Intern</b>, working on interactive models, personal agents, and harness-level self-improvement.</li>
-<li title="Beyond Static Cropping: Layer-Adaptive Visual Localization and Decoding Enhancement"><b>2026.09</b>: Our work on <b>visual grounding in vision-language models</b> was accepted at <b>EACL 2026 Findings</b>.</li>
-<li><b>2026.09</b>: <span class="news-authorship" title="First-listed co-first author; equal contribution">[First author]</span> Our work on <b>agent memory</b>, <a href="https://arxiv.org/abs/2602.02007"><b>xMemory</b></a>, was accepted at <b>NeurIPS 2026</b>.</li>
-<li title="Beyond Task Boundaries: Instruction-Level Parameter Isolation for Supervised Fine-Tuning"><b>2026.09</b>: Our work on <b>supervised fine-tuning</b> was accepted at <b>EMNLP 2026 (Oral)</b>.</li>
-<li title="Detecting Contextual Hallucinations in LLMs with Frequency-Aware Attention"><b>2026.05</b>: Our work on <b>contextual hallucination detection</b> was accepted at <b>ICML 2026</b>.</li>
-<li><b>2026.04</b>: I joined <b>Tencent Yuanbao's Qingyun Program</b> as a research intern working on agent memory.</li>
-<li><b>2026.04</b>: <span class="news-authorship">[Co-first author]</span> Our work on <b>LLM robustness</b>, <a href="https://aclanthology.org/2026.findings-acl.1235/"><b>OSCR-Attack</b></a>, was accepted at <b>ACL 2026 Findings</b>.</li>
-<li><b>2025.11</b>: <span class="news-authorship">[First author]</span> Our work on <b>retrieval and context selection</b>, <a href="https://arxiv.org/abs/2508.05909"><b>SPS</b></a>, was accepted at <b>AAAI 2026 (Oral)</b>.</li>
-<li title="CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation"><b>2025.08</b>: Our work on <b>efficient LLM reasoning</b> was accepted at <b>EMNLP 2025 Main</b>.</li>
-<li title="Human Motion Video Generation: A Survey"><b>2025.07</b>: Our survey on <b>human motion video generation</b> was accepted by <b>IEEE TPAMI (2025)</b>.</li>
-<li><b>2025.05</b>: <span class="news-authorship">[First author]</span> Our work on <b>open-domain question answering</b>, <a href="https://arxiv.org/abs/2503.01606"><b>EmbQA</b></a>, was accepted at <b>ACL 2025 Main</b>.</li>
-<li><b>2024.10</b>: I started my PhD in the <b>NLP Group at King's College London</b>.</li>
-<li><b>2024.06</b>: <span class="news-authorship">[First author]</span> Our work on <b>visual question generation</b>, <a href="https://aclanthology.org/2024.alvr-1.12/"><b>Causal and Temporal Inference in VQG</b></a>, was accepted at <b>ACL ALVR 2024</b>.</li>
-<li><b>2024.02</b>: <span class="news-authorship">[Co-first author]</span> Our work on <b>efficient QA representations</b>, <a href="https://aclanthology.org/2024.lrec-main.490/"><b>EEE-QA</b></a>, was accepted at <b>LREC-COLING 2024</b>.</li>
-<li><b>2023.12</b>: <span class="news-authorship">[Co-first author]</span> Our work on <b>efficient QA representations</b>, <b>EEE-QA</b>, was accepted at <b>AAAI 2024 Deployable AI</b>.</li>
+<li title="SoS-RoPE: Structure-Aware and Serialization-Invariant Positional Encoding for Retrieval-Augmented Generation"><b>2026.11</b>: Our work on <b>positional encoding for retrieval-augmented generation</b> was accepted at <b>AAAI</b>! 🎉</li>
+<li><b>2026.11</b>: I joined <b>Today AI</b> as a <b>Senior Researcher Intern</b>, working on interactive models, personal agents, and harness-level self-improvement! 🎉</li>
+<li title="Beyond Static Cropping: Layer-Adaptive Visual Localization and Decoding Enhancement"><b>2026.09</b>: Our work on <b>visual grounding in vision-language models</b> was accepted at <b>EACL 2026 Findings</b>! 🎉</li>
+<li><b>2026.09</b>: <span class="news-authorship" title="First-listed co-first author; equal contribution">[First author]</span> Our work on <b>agent memory</b>, <a href="https://arxiv.org/abs/2602.02007"><b>xMemory</b></a>, was accepted at <b>NeurIPS 2026</b>! 🎉</li>
+<li title="Beyond Task Boundaries: Instruction-Level Parameter Isolation for Supervised Fine-Tuning"><b>2026.09</b>: Our work on <b>supervised fine-tuning</b> was accepted at <b>EMNLP 2026 (Oral)</b>! 🎉</li>
+<li title="Detecting Contextual Hallucinations in LLMs with Frequency-Aware Attention"><b>2026.05</b>: Our work on <b>contextual hallucination detection</b> was accepted at <b>ICML 2026</b>! 🎉</li>
+<li><b>2026.04</b>: I joined <b>Tencent Yuanbao's Qingyun Program</b> as a research intern working on agent memory! 🎉</li>
+<li><b>2026.04</b>: <span class="news-authorship">[Co-first author]</span> Our work on <b>LLM robustness</b>, <a href="https://aclanthology.org/2026.findings-acl.1235/"><b>OSCR-Attack</b></a>, was accepted at <b>ACL 2026 Findings</b>! 🎉</li>
+<li><b>2025.11</b>: <span class="news-authorship">[First author]</span> Our work on <b>retrieval and context selection</b>, <a href="https://arxiv.org/abs/2508.05909"><b>SPS</b></a>, was accepted at <b>AAAI 2026 (Oral)</b>! 🎉</li>
+<li title="CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation"><b>2025.08</b>: Our work on <b>efficient LLM reasoning</b> was accepted at <b>EMNLP 2025 Main</b>! 🎉</li>
+<li title="Human Motion Video Generation: A Survey"><b>2025.07</b>: Our survey on <b>human motion video generation</b> was accepted by <b>IEEE TPAMI (2025)</b>! 🎉</li>
+<li><b>2025.05</b>: <span class="news-authorship">[First author]</span> Our work on <b>open-domain question answering</b>, <a href="https://arxiv.org/abs/2503.01606"><b>EmbQA</b></a>, was accepted at <b>ACL 2025 Main</b>! 🎉</li>
+<li><b>2024.10</b>: I started my PhD in the <b>NLP Group at King's College London</b>! 🎉</li>
+<li><b>2024.06</b>: <span class="news-authorship">[First author]</span> Our work on <b>visual question generation</b>, <a href="https://aclanthology.org/2024.alvr-1.12/"><b>Causal and Temporal Inference in VQG</b></a>, was accepted at <b>ACL ALVR 2024</b>! 🎉</li>
+<li><b>2024.02</b>: <span class="news-authorship">[Co-first author]</span> Our work on <b>efficient QA representations</b>, <a href="https://aclanthology.org/2024.lrec-main.490/"><b>EEE-QA</b></a>, was accepted at <b>LREC-COLING 2024</b>! 🎉</li>
+<li><b>2023.12</b>: <span class="news-authorship">[Co-first author]</span> Our work on <b>efficient QA representations</b>, <b>EEE-QA</b>, was accepted at <b>AAAI 2024 Deployable AI</b>! 🎉</li>
 </ul>
 </div>
 
@@ -164,48 +159,6 @@ Google Scholar
     Multimodal <span class="pub-count" data-count="multimodal">0</span>
   </button>
 
-</div>
-
-<!-- ========================================================= -->
-<!-- xMemory -->
-<!-- ========================================================= -->
-
-<div class="paper-box pub-item leading-paper"
-     data-category="memory agent">
-
-<div class="paper-box-image">
-<div>
-<div class="badge">NeurIPS 2026</div>
-<img src="images/xMemory_intro_ql.jpg"
-     alt="xMemory">
-</div>
-</div>
-
-<div class="paper-box-text" markdown="1">
-
-[**Beyond RAG for Agent Memory: Retrieval by Decoupling and Aggregation**](https://arxiv.org/abs/2602.02007)
-
-**Zhanghao Hu**†, Qinglin Zhu†, Runcong Zhao, Di Liang, Hanqi Yan, Yulan He, Lin Gui
-
-🔥 <span style="color: #d32f2f; font-weight: bold;">Featured on</span> [**X (47.5K views)**](https://x.com/dair_ai/status/2018765444702982395) <span style="color: #d32f2f; font-weight: bold;">and RedNote (28K views:</span> [**Post 1**](https://xhslink.cn/o/AnNLPGP0oI9), [**Post 2**](https://xhslink.cn/o/78rr8wrgNmQ)<span style="color: #d32f2f; font-weight: bold;">), and recommended by the</span> [**Alan Turing Institute's Chief Scientist**](https://www.linkedin.com/posts/jason-mcewen-57300029_artificialintelligence-machinelearning-agenticai-share-7448667194734899200-XkfJ/).
-
-[![GitHub stars](https://img.shields.io/github/stars/HU-xiaobai/xMemory?style=social)](https://github.com/HU-xiaobai/xMemory)
-[**Project**](https://zhanghao-xmemory.github.io/Academic-project-page-template/) /
-[**Code**](https://github.com/HU-xiaobai/xMemory) /
-[**Paper**](https://arxiv.org/abs/2602.02007)
-
-A hierarchical agent-memory framework that decouples correlated interactions into semantic components and aggregates them for structure-aware retrieval beyond conventional top-k RAG.
-
-<span class="featured-by">
-  <span class="featured-label">Recommendation:</span>
-  <a href="https://www.linkedin.com/posts/jason-mcewen-57300029_artificialintelligence-machinelearning-agenticai-activity-7448667198040141824-jL6S/"><strong>Alan Turing Institute</strong></a> ·
-  <a href="https://venturebeat.com/orchestration/how-xmemory-cuts-token-costs-and-context-bloat-in-ai-agents"><strong>VentureBeat</strong></a> ·
-  <a href="https://x.com/dair_ai/status/2018765444702982395"><strong>DAIR.AI</strong></a> ·
-  <a href="https://www.getmaxim.ai/blog/xmemory-why-top-k-retrieval-breaks-for-agent-memory/"><strong>Maxim AI</strong></a> ·
-  <a href="https://www.linkedin.com/posts/jason-mcewen-57300029_artificialintelligence-machinelearning-agenticai-activity-7448667198040141824-jL6S/"><strong>EmergentMind</strong></a>
-</span>
-
-</div>
 </div>
 
 <!-- ========================================================= -->
@@ -264,6 +217,48 @@ A real-world group-memory benchmark showing that successful recall does not nece
 Xianjie Wu†, **Zhanghao Hu**†, Tianle Gu†, Wuzhenghong Wen, Xiaohang Xu, Yuhui Wang, Yujia Chen, Naifu Liang, et al.
 
 A benchmark for evaluating how well LLMs fulfil diverse team responsibilities across dynamic multi-party collaborative environments.
+
+</div>
+</div>
+
+<!-- ========================================================= -->
+<!-- xMemory -->
+<!-- ========================================================= -->
+
+<div class="paper-box pub-item leading-paper"
+     data-category="memory agent">
+
+<div class="paper-box-image">
+<div>
+<div class="badge">NeurIPS 2026</div>
+<img src="images/xMemory_intro_ql.jpg"
+     alt="xMemory">
+</div>
+</div>
+
+<div class="paper-box-text" markdown="1">
+
+[**Beyond RAG for Agent Memory: Retrieval by Decoupling and Aggregation**](https://arxiv.org/abs/2602.02007)
+
+**Zhanghao Hu**†, Qinglin Zhu†, Runcong Zhao, Di Liang, Hanqi Yan, Yulan He, Lin Gui
+
+🔥 <span style="color: #d32f2f; font-weight: bold;">Featured on</span> [**X (47.5K views)**](https://x.com/dair_ai/status/2018765444702982395) <span style="color: #d32f2f; font-weight: bold;">and RedNote (28K views:</span> [**Post 1**](https://xhslink.cn/o/AnNLPGP0oI9), [**Post 2**](https://xhslink.cn/o/78rr8wrgNmQ)<span style="color: #d32f2f; font-weight: bold;">), and recommended by the</span> [**Alan Turing Institute's Chief Scientist**](https://www.linkedin.com/posts/jason-mcewen-57300029_artificialintelligence-machinelearning-agenticai-share-7448667194734899200-XkfJ/).
+
+[![GitHub stars](https://img.shields.io/github/stars/HU-xiaobai/xMemory?style=social)](https://github.com/HU-xiaobai/xMemory)
+[**Project**](https://zhanghao-xmemory.github.io/Academic-project-page-template/) /
+[**Code**](https://github.com/HU-xiaobai/xMemory) /
+[**Paper**](https://arxiv.org/abs/2602.02007)
+
+A hierarchical agent-memory framework that decouples correlated interactions into semantic components and aggregates them for structure-aware retrieval beyond conventional top-k RAG.
+
+<span class="featured-by">
+  <span class="featured-label">Recommendation:</span>
+  <a href="https://www.linkedin.com/posts/jason-mcewen-57300029_artificialintelligence-machinelearning-agenticai-activity-7448667198040141824-jL6S/"><strong>Alan Turing Institute</strong></a> ·
+  <a href="https://venturebeat.com/orchestration/how-xmemory-cuts-token-costs-and-context-bloat-in-ai-agents"><strong>VentureBeat</strong></a> ·
+  <a href="https://x.com/dair_ai/status/2018765444702982395"><strong>DAIR.AI</strong></a> ·
+  <a href="https://www.getmaxim.ai/blog/xmemory-why-top-k-retrieval-breaks-for-agent-memory/"><strong>Maxim AI</strong></a> ·
+  <a href="https://www.linkedin.com/posts/jason-mcewen-57300029_artificialintelligence-machinelearning-agenticai-activity-7448667198040141824-jL6S/"><strong>EmergentMind</strong></a>
+</span>
 
 </div>
 </div>
