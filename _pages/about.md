@@ -51,7 +51,7 @@ My current research focuses on **interactive and omni-modal models** and **harne
 
 - **Harness Self-Improvement and RSI.** I explore harness-level recursive self-improvement for interactive and omni-modal agents. My goal is to develop feedback loops that let agents improve their memory, workflows, and supporting harnesses over time.
 
-- **Agent Memory and Context Management.** My work spans efficient QA representations and retrieval ([EEE-QA, LREC-COLING 2024](https://aclanthology.org/2024.lrec-main.490/); [EmbQA, ACL 2025](https://arxiv.org/abs/2503.01606); [SPS, AAAI 2026 Oral](https://arxiv.org/abs/2508.05909)) and structured long-term agent memory ([xMemory, NeurIPS 2026](https://arxiv.org/abs/2602.02007)). I am interested in **adaptive memory organisation and utility-driven memory evolution**.
+- **Agent Memory and Retrieval/RAG.** My work spans efficient retrieval/RAG ([EEE-QA, LREC-COLING 2024](https://aclanthology.org/2024.lrec-main.490/); [EmbQA, ACL 2025](https://arxiv.org/abs/2503.01606); [SPS, AAAI 2026 Oral](https://arxiv.org/abs/2508.05909)) and structured long-term agent memory ([xMemory, NeurIPS 2026](https://arxiv.org/abs/2602.02007)). I am interested in **adaptive memory organisation and utility-driven memory evolution**.
 
 - **Agent Evaluation and Collaboration.** My work includes [GroupAssistBench](https://arxiv.org/abs/2611.04867) for memory-informed group assistance and **CoMateEval** for dynamic multi-party collaboration (both submitted to ICLR 2027). I focus on **effective assistance and coordination in realistic interactions**.
 
