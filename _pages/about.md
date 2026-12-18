@@ -74,6 +74,7 @@ Previously, I was a <strong>Qingyun Research Intern at <a href="https://yuanbao.
 <li style="margin:0 0 3px;font-size:0.9em;line-height:1.45;">Responsible for <strong>mid-training and post-training</strong> of interactive models.</li>
 <li style="margin:0 0 3px;font-size:0.9em;line-height:1.45;">Explore <strong>harness-level RSI</strong> for interactive and omni-modal agents.</li>
 <li style="margin:0;font-size:0.9em;line-height:1.45;">Co-led <strong>CoMateEval</strong> (<strong>ICLR 2027</strong>), a benchmark for dynamic multi-party collaboration.</li>
+</ul>
 </div>
 <div class="industry-card" aria-labelledby="experience-tencent" style="margin:0 0 9px;padding:11px 15px;border:1px solid #e1e6ec;border-left:3px solid #a9b5c4;border-radius:8px;background:#fff;">
 <div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:3px 12px;">
