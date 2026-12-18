@@ -24,9 +24,9 @@ Hi, everyone! I am currently a third-year PhD student (10.2024–) in the [NLP G
 
 <p>
 My current research focuses on <strong>interactive and omni-modal models</strong> and <strong>harness-level recursive self-improvement (RSI)</strong>, with a particular interest in <strong>personal agents</strong>.
-I am currently a <strong>Senior Researcher Intern at <a href="https://today.ai/" target="_blank" rel="noopener noreferrer" style="white-space:nowrap;"><img src="https://today.ai/today-logo-icon.png" alt="" aria-hidden="true" width="18" height="18" referrerpolicy="no-referrer" style="display:inline-block;width:18px;height:18px;margin:0 4px 0 2px;vertical-align:-3px;object-fit:contain;border:0;border-radius:3px;box-shadow:none;" /> Today AI</a></strong>, responsible for <strong>mid-training and post-training of interactive models</strong>.
-I have led or co-led <strong>8 research works as first/co-first author</strong>, with publications at <strong>NeurIPS, AAAI (Oral), ACL, and LREC-COLING</strong>, among others.
-Previously, I was a <strong>Qingyun Research Intern at <a href="https://yuanbao.tencent.com/" target="_blank" rel="noopener noreferrer" style="white-space:nowrap;"><img src="https://static.yuanbao.tencent.com/m/yuanbao-web/favicon_new@32.png" alt="" aria-hidden="true" width="18" height="18" referrerpolicy="no-referrer" style="display:inline-block;width:18px;height:18px;margin:0 4px 0 2px;vertical-align:-3px;object-fit:contain;border:0;border-radius:3px;box-shadow:none;" /> Tencent Yuanbao</a></strong>.
+I am currently a <strong>Senior Researcher Intern at <a href="https://today.ai/" target="_blank" rel="noopener noreferrer" style="white-space:nowrap;"><img src="https://today.ai/today-logo-icon.png" alt="" aria-hidden="true" width="18" height="18" referrerpolicy="no-referrer" style="display:inline-block;width:18px;height:18px;margin:0 4px 0 2px;vertical-align:-3px;object-fit:contain;border:0;border-radius:3px;box-shadow:none;" />Today AI</a></strong>, responsible for <strong>mid-training and post-training of interactive models</strong>.
+I have led or co-led <strong>8 research works as first/co-first author</strong>, with publications at <strong>NeurIPS, ICLR, AAAI (Oral), ACL, and LREC-COLING</strong>, among others.
+Previously, I was a <strong>Qingyun Research Intern at <a href="https://yuanbao.tencent.com/" target="_blank" rel="noopener noreferrer" style="white-space:nowrap;"><img src="https://static.yuanbao.tencent.com/m/yuanbao-web/favicon_new@32.png" alt="" aria-hidden="true" width="18" height="18" referrerpolicy="no-referrer" style="display:inline-block;width:18px;height:18px;margin:0 4px 0 2px;vertical-align:-3px;object-fit:contain;border:0;border-radius:3px;box-shadow:none;" />Tencent Yuanbao</a></strong>.
 </p>
 
 ⭐ I am actively seeking job opportunities. Please feel free to contact me about relevant openings.
@@ -56,7 +56,7 @@ Previously, I was a <strong>Qingyun Research Intern at <a href="https://yuanbao.
 
 - **Agent Harness and RSI.** I study agent harnesses, with a current focus on **harness-level recursive self-improvement** through interaction and feedback. This builds on my work in RAG/retrieval and context management ([EEE-QA, LREC-COLING 2024](https://aclanthology.org/2024.lrec-main.490/); [EmbQA, ACL 2025](https://arxiv.org/abs/2503.01606); [SPS, AAAI 2026 Oral](https://arxiv.org/abs/2508.05909)) and structured long-term agent memory ([xMemory, NeurIPS 2026](https://arxiv.org/abs/2602.02007)). I am particularly interested in **adaptive memory organisation, utility-driven memory evolution, and feedback-driven workflow improvement**.
 
-- **Agent Evaluation and Collaboration.** My work includes [GroupAssistBench, Arxiv 2026.11](https://arxiv.org/abs/2611.04867) for memory-informed group assistance and **CoMateEval** for dynamic multi-party collaboration (both submitted to ICLR 2027). I focus on **effective assistance and coordination in realistic interactions**.
+- **Agent Evaluation and Collaboration.** My work includes [GroupAssistBench](https://arxiv.org/abs/2611.04867) for memory-informed group assistance and **CoMateEval (ICLR 2027)** for dynamic multi-party collaboration. I focus on **effective assistance and coordination in realistic interactions**.
 
 
 <!-- Keep these HTML lines flush left, without blank lines inside the container. -->
@@ -73,8 +73,7 @@ Previously, I was a <strong>Qingyun Research Intern at <a href="https://yuanbao.
 <ul style="margin:5px 0 0!important;padding-left:19px;">
 <li style="margin:0 0 3px;font-size:0.9em;line-height:1.45;">Responsible for <strong>mid-training and post-training</strong> of interactive models.</li>
 <li style="margin:0 0 3px;font-size:0.9em;line-height:1.45;">Explore <strong>harness-level RSI</strong> for interactive and omni-modal agents.</li>
-<li style="margin:0;font-size:0.9em;line-height:1.45;">Co-led <strong>CoMateEval</strong>, a benchmark for dynamic multi-party collaboration.</li>
-</ul>
+<li style="margin:0;font-size:0.9em;line-height:1.45;">Co-led <strong>CoMateEval</strong> (<strong>ICLR 2027</strong>), a benchmark for dynamic multi-party collaboration.</li>
 </div>
 <div class="industry-card" aria-labelledby="experience-tencent" style="margin:0 0 9px;padding:11px 15px;border:1px solid #e1e6ec;border-left:3px solid #a9b5c4;border-radius:8px;background:#fff;">
 <div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:3px 12px;">
@@ -105,6 +104,7 @@ Previously, I was a <strong>Qingyun Research Intern at <a href="https://yuanbao.
 <h1 id="news">🔥 News</h1>
 <div class="news-list" markdown="0" tabindex="0" aria-label="Recent news" style="max-height:250px;overflow-y:auto;padding-right:10px;">
 <ul style="margin:0;padding-left:1.2em;font-weight:400;line-height:1.65;">
+<li title="CoMateEval: Benchmarking LLMs Across Team Roles in Dynamic Multi-Party Collaboration" style="margin:0 0 0.6em;"><span style="color:#606b79;font-size:0.9em;font-weight:600;white-space:nowrap;">2026.12</span> / <span class="news-authorship" title="Co-first author; equal contribution" style="display:inline-block;padding:0.05em 0.45em;margin-right:0.15em;border:1px solid #d3d9e1;border-radius:4px;background:transparent;color:#5b6573;font-size:0.82em;font-weight:600;line-height:1.45;white-space:nowrap;">Co-first author</span> Our work on <strong>dynamic multi-party collaboration</strong>, <strong>CoMateEval</strong>, was accepted at <strong style="display:inline-block;padding:0.05em 0.4em;border:1px solid #c6d9ed;border-radius:4px;background:#edf4fc;color:#1f4e79;font-size:0.95em;font-weight:700;line-height:1.45;white-space:nowrap;"><em>ICLR 2027</em></strong>! 🎉</li>
 <li title="SoS-RoPE: Structure-Aware and Serialization-Invariant Positional Encoding for Retrieval-Augmented Generation" style="margin:0 0 0.6em;"><span style="color:#606b79;font-size:0.9em;font-weight:600;white-space:nowrap;">2026.11</span> / Our work on <strong>positional encoding for retrieval-augmented generation</strong> was accepted at <strong style="display:inline-block;padding:0.05em 0.4em;border:1px solid #c6d9ed;border-radius:4px;background:#edf4fc;color:#1f4e79;font-size:0.95em;font-weight:700;line-height:1.45;white-space:nowrap;"><em>AAAI 2027</em></strong>! 🎉</li>
 <li style="margin:0 0 0.6em;"><span style="color:#606b79;font-size:0.9em;font-weight:600;white-space:nowrap;">2026.11</span> / I joined <strong>Today AI</strong> as a <strong>Senior Researcher Intern</strong>, working on interactive models, personal agents, and harness-level self-improvement! 🎉</li>
 <li title="Beyond Static Cropping: Layer-Adaptive Visual Localization and Decoding Enhancement" style="margin:0 0 0.6em;"><span style="color:#606b79;font-size:0.9em;font-weight:600;white-space:nowrap;">2026.09</span> / Our work on <strong>visual grounding in vision-language models</strong> was accepted at <strong style="display:inline-block;padding:0.05em 0.4em;border:1px solid #c6d9ed;border-radius:4px;background:#edf4fc;color:#1f4e79;font-size:0.95em;font-weight:700;line-height:1.45;white-space:nowrap;"><em>EACL 2026 Findings</em></strong>! 🎉</li>
@@ -201,12 +201,11 @@ A real-world group-memory benchmark showing that successful recall does not nece
 <!-- CoMateEval -->
 <!-- ========================================================= -->
 
-<div class="paper-box pub-item leading-paper"
-     data-category="agent">
+<div class="paper-box pub-item leading-paper" data-category="agent">
 
 <div class="paper-box-image">
 <div>
-<div class="badge">ICLR 2027 Submission</div>
+<div class="badge">ICLR 2027</div>
 <img src="images/CoMateSim.png"
      alt="CoMateEval"
      width="100%">
