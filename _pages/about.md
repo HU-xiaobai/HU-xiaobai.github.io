@@ -25,7 +25,7 @@ Hi, everyone! I am currently a third-year PhD student (10.2024–) in the [NLP G
 <p>
 My current research focuses on <strong>interactive and omni-modal models</strong> and <strong>harness-level recursive self-improvement (RSI)</strong>, with a particular interest in <strong>personal agents</strong>.
 I am currently a <strong>Senior Researcher Intern at <a href="https://today.ai/" target="_blank" rel="noopener noreferrer" style="white-space:nowrap;"><img src="https://today.ai/today-logo-icon.png" alt="" aria-hidden="true" width="18" height="18" referrerpolicy="no-referrer" style="display:inline-block;width:18px;height:18px;margin:0 4px 0 2px;vertical-align:-3px;object-fit:contain;border:0;border-radius:3px;box-shadow:none;" />Today AI</a></strong>, responsible for <strong>mid-training and post-training of interactive models</strong>.
-I have led or co-led <strong>8 research works as first/co-first author</strong>, with publications at <strong>NeurIPS, ICLR, AAAI (Oral), ACL, and LREC-COLING</strong>, among others.
+I have led or co-led <strong>8 research works as first/co-first author</strong>, with publications at <strong>ICLR, NeurIPS, AAAI (Oral), ACL, and LREC-COLING</strong>, among others.
 Previously, I was a <strong>Qingyun Research Intern at <a href="https://yuanbao.tencent.com/" target="_blank" rel="noopener noreferrer" style="white-space:nowrap;"><img src="https://static.yuanbao.tencent.com/m/yuanbao-web/favicon_new@32.png" alt="" aria-hidden="true" width="18" height="18" referrerpolicy="no-referrer" style="display:inline-block;width:18px;height:18px;margin:0 4px 0 2px;vertical-align:-3px;object-fit:contain;border:0;border-radius:3px;box-shadow:none;" />Tencent Yuanbao</a></strong>.
 </p>
 
