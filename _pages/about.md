@@ -56,7 +56,7 @@ Previously, I was a <strong>Qingyun Research Intern at <a href="https://yuanbao.
 
 - **Agent Harness and RSI.** I study agent harnesses, with a current focus on **harness-level recursive self-improvement** through interaction and feedback. This builds on my work in RAG/retrieval and context management ([EEE-QA, LREC-COLING 2024](https://aclanthology.org/2024.lrec-main.490/); [EmbQA, ACL 2025](https://arxiv.org/abs/2503.01606); [SPS, AAAI 2026 Oral](https://arxiv.org/abs/2508.05909)) and structured long-term agent memory ([xMemory, NeurIPS 2026](https://arxiv.org/abs/2602.02007)). I am particularly interested in **adaptive memory organisation, utility-driven memory evolution, and feedback-driven workflow improvement**.
 
-- **Agent Evaluation and Collaboration.** My work includes [GroupAssistBench](https://arxiv.org/abs/2611.04867) for memory-informed group assistance and **CoMateEval (ICLR 2027)** for dynamic multi-party collaboration. I focus on **effective assistance and coordination in realistic interactions**.
+- **Agent Evaluation for Memory and Collaboration.** My work includes [GroupAssistBench](https://arxiv.org/abs/2611.04867) for memory-informed group assistance and **CoMateEval (ICLR 2027)** for dynamic multi-party collaboration. I focus on **effective assistance and coordination in realistic interactions**.
 
 
 <!-- Keep these HTML lines flush left, without blank lines inside the container. -->
